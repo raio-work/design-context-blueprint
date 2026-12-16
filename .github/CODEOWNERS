@@ -1,0 +1,37 @@
+# CODEOWNERS
+#
+# Define quem precisa revisar mudanças em cada pasta.
+# Doc: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+#
+# v0: DONOS AINDA NÃO DEFINIDOS. Todas as linhas estão comentadas com placeholders.
+# Para ativar: crie os times na organização, troque o placeholder pelo time real
+# e remova o "#" do começo da linha. A última regra que casa com o arquivo vence.
+#
+# Convenção de nomes dos times: <org>/design-owners-<camada>
+
+# Padrão (fallback para qualquer arquivo sem dono específico)
+# *                              @raio-work/design-ops
+
+# Camada 1. Marca (um time por marca quando houver mais de uma)
+# /brands/                       @raio-work/design-owners-marca
+# /brands/<marca>/               @raio-work/design-owners-<marca>
+
+# Camada 2. Experiência
+# /experience/                   @raio-work/design-owners-experiencia
+
+# Camada 3. Design System
+# /system/                       @raio-work/design-owners-ds
+# /system/components/            @raio-work/design-owners-ds @raio-work/engenharia-ds
+# /system/tokens/                @raio-work/design-owners-ds @raio-work/engenharia-ds
+
+# Camada 4. Produto e jornadas
+# /product/                      @raio-work/design-owners-produto
+
+# Transversais
+# /decisions/                    @raio-work/design-ops
+# /ops/                          @raio-work/design-ops
+# /skills/                       @raio-work/design-ops
+# /mcp/                          @raio-work/engenharia-ds
+# /_meta/                        @raio-work/design-ops
+# /AGENTS.md                     @raio-work/design-ops
+# /.github/                      @raio-work/design-ops

@@ -1,0 +1,24 @@
+{
+  "$description": "Tokens semânticos (por papel). Valores são aliases para primitivos da marca. v0.1.0: estrutura sem valores.",
+  "color": {
+    "$type": "color",
+    "action": {},
+    "text": {},
+    "surface": {},
+    "border": {},
+    "feedback": {}
+  },
+  "space": {
+    "$type": "dimension",
+    "inset": {},
+    "stack": {},
+    "inline": {}
+  },
+  "radius": { "$type": "dimension" },
+  "typography": { "$type": "typography" },
+  "shadow": { "$type": "shadow" },
+  "motion": {
+    "duration": { "$type": "duration" },
+    "easing": { "$type": "cubicBezier" }
+  }
+}

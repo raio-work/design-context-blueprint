@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/raio-work/design-context-blueprint/_meta/schemas/record.schema.json",
+  "title": "Front matter de registro do Design Context",
+  "type": "object",
+  "required": ["kind", "id", "authority", "owners", "approved_by", "approved_at", "applies_to", "references", "superseded_by"],
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "enum": ["brand", "principle", "foundation", "component", "pattern", "template", "decision", "process", "product", "persona", "journey", "flow", "glossary"]
+    },
+    "id": { "type": "string", "pattern": "^([a-z]+:[A-Za-z0-9_./<>-]+|DEC-[0-9]{3}|OPS-[0-9]{3})$" },
+    "authority": { "enum": ["draft", "current", "archived"] },
+    "owners": { "type": "array", "items": { "type": "string" } },
+    "approved_by": { "type": ["string", "array", "null"] },
+    "approved_at": { "type": ["string", "null"], "format": "date" },
+    "applies_to": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "references": { "type": "array", "items": { "type": "string" } },
+    "superseded_by": { "type": ["string", "null"] },
+    "review_triggers": { "type": "array", "items": { "type": "string" } },
+    "verified_by": { "type": "array", "items": { "type": "string" } }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "authority": { "const": "current" } } },
+      "then": { "properties": { "approved_by": { "not": { "type": "null" } }, "approved_at": { "type": "string" } } }
+    },
+    {
+      "if": { "properties": { "authority": { "const": "archived" } } },
+      "then": { "properties": { "superseded_by": { "type": "string" } } }
+    }
+  ]
+}

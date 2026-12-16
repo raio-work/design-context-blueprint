@@ -1,0 +1,22 @@
+{
+  "$description": "Tokens primitivos da marca <marca> (valores crus, sem papel de uso). Exemplo de formato DTCG 2025.10: substitua pelos valores reais.",
+  "color": {
+    "$type": "color",
+    "<matiz>": {
+      "<passo>": {
+        "$value": { "colorSpace": "srgb", "components": [0, 0, 0], "hex": "#000000" },
+        "$description": "<exemplo>"
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "brand": { "$value": ["<Família>", "sans-serif"] }
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "signature": { "$value": { "value": 0, "unit": "px" } }
+  }
+}

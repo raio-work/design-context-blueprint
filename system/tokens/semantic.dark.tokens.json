@@ -1,0 +1,11 @@
+{
+  "$description": "Sobrescritas de tokens semânticos para o modo escuro. v0.1.0: estrutura sem valores.",
+  "color": {
+    "$type": "color",
+    "action": {},
+    "text": {},
+    "surface": {},
+    "border": {},
+    "feedback": {}
+  }
+}

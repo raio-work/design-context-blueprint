@@ -1,0 +1,32 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/resolver.json",
+  "version": "2025.10",
+  "name": "design-context",
+  "description": "Combina marca × modo. Ordem: primitivos da marca, semânticos, modo, componente. Trocar 'marca-referencia' pela marca real.",
+  "sets": {
+    "semantic": { "sources": [{ "$ref": "semantic.tokens.json" }] },
+    "component": { "sources": [{ "$ref": "component.tokens.json" }] }
+  },
+  "modifiers": {
+    "brand": {
+      "description": "Uma entrada por pasta em brands/.",
+      "contexts": {
+        "marca-referencia": [{ "$ref": "../../brands/marca-referencia/tokens/primitives.tokens.json" }]
+      },
+      "default": "marca-referencia"
+    },
+    "mode": {
+      "contexts": {
+        "light": [],
+        "dark": [{ "$ref": "semantic.dark.tokens.json" }]
+      },
+      "default": "light"
+    }
+  },
+  "resolutionOrder": [
+    { "$ref": "#/modifiers/brand" },
+    { "$ref": "#/sets/semantic" },
+    { "$ref": "#/modifiers/mode" },
+    { "$ref": "#/sets/component" }
+  ]
+}

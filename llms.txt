@@ -1,0 +1,16 @@
+# design-context-blueprint
+
+> ARQUIVO GERADO. Não edite à mão. Na v0 este é um placeholder; a geração automática a partir dos registros `current` entra junto com a automação.
+
+Índice da base de Design Context para LLMs. Comece por /AGENTS.md.
+
+## Camadas
+- [Marcas](brands/README.md)
+- [Experiência](experience/README.md)
+- [Design System](system/README.md)
+- [Produto e jornadas](product/README.md)
+
+## Governança
+- [Decisões](decisions/README.md)
+- [Design Ops](ops/README.md)
+- [Glossário](_meta/glossary.md)

@@ -6,7 +6,7 @@ O Design Context diz **o que** está decidido. Esta pasta é a parte da governan
 
 Ela fica dentro do Design Context, e não num repositório à parte, porque o processo está acoplado ao contexto: o portão do AGENTS.md, os donos (`_meta/governance/owners.yaml`) e os templates de proposta vivem aqui, e uma mudança de regra entra na mesma proposta que a sua aplicação.
 
-Documento de origem: [Design Ops para Design Agêntico v0.1.1](https://claude.ai/artifact/5BbUSrGFPZJh3DDTVhCWMp). Os arquivos abaixo são a versão em registros desse documento, todos em `draft` até os donos serem definidos.
+Documento de origem: [Design Ops para Design Agêntico v0.1.1](../docs/design-ops.md). Os arquivos abaixo são a versão em registros desse documento, todos em `draft` até os donos serem definidos.
 
 ## Duas trilhas
 

@@ -10,6 +10,10 @@
 - [Design System](system/README.md)
 - [Produto e jornadas](product/README.md)
 
+## Orientação
+- [Agent-Ready Design Context](docs/design-context.md)
+- [Design Ops para Design Agêntico](docs/design-ops.md)
+
 ## Governança
 - [Decisões](decisions/README.md)
 - [Design Ops](ops/README.md)

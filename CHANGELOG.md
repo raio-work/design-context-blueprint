@@ -2,6 +2,16 @@
 
 Registra mudanças em registros `current` e na estrutura da base. Formato inspirado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/), versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.1.2] - 2026-12-16
+
+### Adicionado
+
+- `docs/` com os documentos completos Agent-Ready Design Context (v0.1.0) e Design Ops para Design Agêntico (v0.1.1). A partir daqui, os dois evoluem neste repositório.
+
+### Alterado
+
+- Links para os docs apontam para `docs/` em vez dos artifacts.
+
 ## [0.1.1] - 2026-12-16
 
 ### Alterado

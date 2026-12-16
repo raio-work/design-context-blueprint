@@ -2,7 +2,7 @@
 
 Instrução canônica para qualquer agente (Claude Code, Cursor, Copilot, Stitch, servidores MCP) que leia ou altere este repositório, ou que construa produto a partir dele. Outros arquivos de instrução (como `CLAUDE.md`) apenas apontam para cá.
 
-> **v0.1.1 · estrutura.** A base ainda não tem registros `current`. Enquanto isso for verdade, não há decisão de design vigente: não invente valores, componentes ou regras de marca a partir deste repositório.
+> **v0.1.2 · estrutura.** A base ainda não tem registros `current`. Enquanto isso for verdade, não há decisão de design vigente: não invente valores, componentes ou regras de marca a partir deste repositório.
 
 ## O que é este repositório
 
@@ -13,13 +13,14 @@ Um **Design Context**: decisões de design de uma ou mais marcas, escritas como 
 3. `system/` Design System (tokens, fundamentos, componentes, padrões, templates)
 4. `product/` Produto e jornadas
 
-Transversais: `decisions/` (decisões entre camadas), `ops/` (processo), `skills/`, `mcp/`, `_meta/` (templates, schemas, donos, glossário, adaptadores de plataforma).
+Transversais: `docs/` (orientação, não governa), `decisions/` (decisões entre camadas), `ops/` (processo), `skills/`, `mcp/`, `_meta/` (templates, schemas, donos, glossário, adaptadores de plataforma).
 
 ## Como ler
 
 - MUST usar apenas registros com `authority: current`. Ignore `draft` e `archived`.
 - MUST tratar tokens (`*.tokens.json`) como normativos e a prosa como racional. Em conflito, o token vence e o conflito é reportado.
 - MUST respeitar a força declarada nas regras: MUST, MUST NOT, SHOULD, SHOULD NOT.
+- MUST NOT tratar `docs/` como regra. São documentos de orientação; em conflito com um registro `current`, o registro vence.
 - MUST NOT inferir aprovação de merge, silêncio ou uso. Aprovação está em `approved_by` e `approved_at`.
 - SHOULD resolver referências (`references:`) antes de agir sobre um registro.
 - Um registro `archived` aponta para o substituto em `superseded_by`. Siga para o substituto.

@@ -2,9 +2,9 @@
 
 Blueprint de um **Design Context** (Contexto de Design): a base versionada que guarda todas as decisões e assets de design de uma marca (ou multi-marcas) e do seu ecossistema de produtos, escritas como registros de texto que pessoas e agentes conseguem ler e seguir.
 
-> **v0.1.1 · só estrutura.** Ainda não há conteúdo de marca. A base será preenchida a partir de uma marca real com Design System existente e servirá de referência para todos os próximos projetos.
+> **v0.1.2 · só estrutura.** Ainda não há conteúdo de marca. A base será preenchida a partir de uma marca real com Design System existente e servirá de referência para todos os próximos projetos.
 
-Documento de referência: [Agent-Ready Design Context v0.1.0](https://claude.ai/artifact/RWDawvaq1s4sWYvRHDuqKd). Este repositório é a implementação dele.
+Documentos de orientação em [`docs/`](docs/): [Agent-Ready Design Context](docs/design-context.md) (o que é a base e como se organiza) e [Design Ops para Design Agêntico](docs/design-ops.md) (como ela evolui). Este repositório é a implementação deles, e os dois evoluem aqui.
 
 ## Compromisso
 
@@ -52,6 +52,7 @@ Fase seguinte: ecossistema de produtos, personas, jornadas e fluxos como especif
 | [`skills/`](skills/) | Agent Skills para tarefas de design (aplicar voz, gerar tela, revisar a11y) |
 | [`mcp/`](mcp/) | Servidor MCP que servirá registros e tokens |
 | [`_meta/`](_meta/) | Templates por tipo de registro, schema do front matter, donos, glossário, adaptadores de plataforma |
+| [`docs/`](docs/) | Documentos de orientação: Design Context e Design Ops. Explicam e justificam, não governam |
 | [`AGENTS.md`](AGENTS.md) | Instrução única para agentes (porta de entrada) |
 
 ## Estrutura
@@ -62,6 +63,7 @@ design-context-blueprint/
 ├── README.md
 ├── CHANGELOG.md
 ├── llms.txt                   # gerado: índice da base para LLMs
+├── docs/                      # documentos de orientação (não governam)
 ├── brands/
 │   ├── _shared/               # regras comuns a todas as marcas
 │   └── <marca>/               # brand.md, voice.md, visual-identity.md, tokens/, assets/, DESIGN.md (gerado)
@@ -125,7 +127,7 @@ superseded_by: null
 5. **Validação automática** de schema, links, DTCG e contraste (a implementar; ver abaixo).
 6. **Pesquisa fora do registro:** comparações e alternativas vão para `decisions/`.
 
-O **como** (fluxo de proposta, revisão e promoção, portão para agentes, rituais) está em [`ops/`](ops/), detalhado no documento [Design Ops para Design Agêntico](https://claude.ai/artifact/5BbUSrGFPZJh3DDTVhCWMp).
+O **como** (fluxo de proposta, revisão e promoção, portão para agentes, rituais) está em [`ops/`](ops/), detalhado no documento [Design Ops para Design Agêntico](docs/design-ops.md).
 
 ## Estado da v0
 

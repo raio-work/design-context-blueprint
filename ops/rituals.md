@@ -18,4 +18,4 @@ Cada ritual existe para destravar uma decisão (princípio 7).
 | --- | --- | --- | --- |
 | Crítica de design | Semanal | Qual direção da trilha 2 seguir | Designers + donos convidados |
 | Triagem de lacunas | A definir | O que vira proposta, regra ou "não faremos" | Donos das camadas |
-| Onboarding de GitHub | Por turma | Autonomia para abrir o primeiro PR | Design Ops |
+| Onboarding de Git | Por turma | Autonomia para abrir a primeira proposta de mudança | Design Ops |

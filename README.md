@@ -1,80 +1,146 @@
 # design-context-blueprint
 
-Blueprint de um **Design Context**: a base versionada onde moram todas as decisões e assets de design de uma marca (ou multi-marcas) e do seu ecossistema de produtos, escrita como instruções semânticas que pessoas e agentes conseguem ler e seguir.
+Blueprint de um **Design Context** (Contexto de Design): a base versionada que guarda todas as decisões e assets de design de uma marca (ou multi-marcas) e do seu ecossistema de produtos, escritas como registros de texto que pessoas e agentes conseguem ler e seguir.
 
-> **Status: v0.1.0 · só estrutura.** Ainda não há conteúdo de marca. Este repositório será preenchido a partir de uma marca real com Design System existente e servirá de referência para todos os próximos projetos.
+> **v0.1.1 · só estrutura.** Ainda não há conteúdo de marca. A base será preenchida a partir de uma marca real com Design System existente e servirá de referência para todos os próximos projetos.
 
-## Por que este repositório existe
+Documento de referência: [Agent-Ready Design Context v0.1.0](https://claude.ai/artifact/RWDawvaq1s4sWYvRHDuqKd). Este repositório é a implementação dele.
 
-O compromisso do projeto é:
+## Compromisso
 
 > Estruturar as decisões e assets de design de uma marca (ou multi-marcas) e seu ecossistema de produtos, do conceito à entrega do Design System para a camada consumidora, por meio de uma estrutura de instruções semânticas que eliminem a necessidade de uma ferramenta de protótipo e permita que a construção, seja em qual estágio for, de forma agêntica (design in code via MCP, Agent, Skill, LLM).
 
-Na prática, isso significa que **a decisão de design mora aqui, em texto versionado**, e não num arquivo de ferramenta de protótipo. Qualquer ferramenta (IDE + LLM, canvas, gerador de telas) lê o mesmo contexto.
+Tudo nesta base é avaliado contra esse compromisso: cada decisão de design existe como texto versionado, legível por pessoas e por agentes, e não como um arquivo de ferramenta de protótipo.
 
-## Documentos de referência
+## O que é um Design Context
 
-| Documento | O que define |
-| --- | --- |
-| [Agent-Ready Design Context v0.1.0](https://claude.ai/artifact/RWDawvaq1s4sWYvRHDuqKd) | **O que** está decidido e onde mora: camadas, formato dos registros, arquitetura e governança |
-| [Design Ops para Design Agêntico v0.1.1](https://claude.ai/artifact/5BbUSrGFPZJh3DDTVhCWMp) | **Como** o time estuda, propõe e aprova mudanças, e como o produto é construído a partir delas |
+O conjunto de decisões de design entregue a quem constrói (pessoa ou agente) como contexto. O termo segue o uso de mercado (Atlassian, Figma, DESIGN.md). **Design System é uma das camadas** do Design Context, não o todo.
 
-## As quatro camadas
+A base é **agnóstica de ferramenta e de plataforma**: são arquivos Markdown, JSON e YAML num repositório Git, que pode estar em GitHub, GitLab, Bitbucket ou qualquer outro serviço. Nada aqui depende de uma ferramenta de design ou de um provedor de Git.
 
-A dependência vai numa direção só. Uma camada pode referenciar a de cima, nunca a de baixo.
+## Assets em quatro camadas
+
+A dependência vai numa direção só: uma camada referencia a de cima, nunca a de baixo.
 
 ```text
 Marca  →  Experiência  →  Design System  →  Produto e jornadas
 brands/   experience/     system/            product/
 ```
 
-## Mapa do repositório
+### Camada 1. Marca · [`brands/`](brands/)
+
+Uma pasta por marca: plataforma de marca (propósito, posicionamento, personalidade), identidade verbal (tom de voz), identidade visual (logo, cor, tipo, iconografia, imagem) e tokens primitivos.
+
+### Camada 2. Experiência · [`experience/`](experience/)
+
+O Conceito: como a marca vira experiência digital. Princípios testáveis (XP1, XP2...), look & feel, conteúdo e UX writing, acessibilidade como intenção e estados do usuário, do sistema e do agente.
+
+### Camada 3. Design System · [`system/`](system/)
+
+Tokens semânticos e de componente (DTCG 2025.10, com resolver marca × modo), fundamentos, contratos de componente, famílias e padrões, templates de página.
+
+### Camada 4. Produto e jornadas · [`product/`](product/)
+
+Fase seguinte: ecossistema de produtos, personas, jornadas e fluxos como especificação.
+
+### Transversal. Governança do conhecimento
+
+| Pasta | Para quê |
+| --- | --- |
+| [`decisions/`](decisions/) | Registros de decisão para mudanças entre camadas (`DEC-NNN`) |
+| [`ops/`](ops/) | Processo de Design Ops: como o time estuda, propõe e aprova mudanças nesta base |
+| [`skills/`](skills/) | Agent Skills para tarefas de design (aplicar voz, gerar tela, revisar a11y) |
+| [`mcp/`](mcp/) | Servidor MCP que servirá registros e tokens |
+| [`_meta/`](_meta/) | Templates por tipo de registro, schema do front matter, donos, glossário, adaptadores de plataforma |
+| [`AGENTS.md`](AGENTS.md) | Instrução única para agentes (porta de entrada) |
+
+## Estrutura
 
 ```text
 design-context-blueprint/
-├── AGENTS.md          # instrução canônica para agentes (porta de entrada)
-├── CLAUDE.md          # só aponta para o AGENTS.md
-├── CHANGELOG.md       # o que mudou em registros current
-├── llms.txt           # gerado: índice da base para LLMs
-├── .github/           # CODEOWNERS, templates de PR e de issue
-├── brands/            # Camada 1: uma pasta por marca
-├── experience/        # Camada 2: princípios, look & feel, conteúdo, a11y, estados
-├── system/            # Camada 3: tokens, fundamentos, componentes, padrões, templates
-├── product/           # Camada 4: ecossistema, personas, jornadas, fluxos
-├── decisions/         # registros de decisão entre camadas (DEC-NNN)
-├── ops/               # processo de Design Ops (como o contexto evolui)
-├── skills/            # Agent Skills (SKILL.md) para tarefas de design
-├── mcp/               # servidor MCP que servirá registros e tokens
-└── _meta/             # templates, schemas e glossário da própria base
+├── AGENTS.md                  # instrução canônica para agentes (CLAUDE.md só aponta para cá)
+├── README.md
+├── CHANGELOG.md
+├── llms.txt                   # gerado: índice da base para LLMs
+├── brands/
+│   ├── _shared/               # regras comuns a todas as marcas
+│   └── <marca>/               # brand.md, voice.md, visual-identity.md, tokens/, assets/, DESIGN.md (gerado)
+├── experience/
+│   ├── principles.md
+│   ├── look-and-feel.md
+│   ├── content.md
+│   ├── accessibility.md
+│   └── states/                # user.md, system.md, agentic.md
+├── system/
+│   ├── tokens/                # semantic, component, resolver (marca × modo)
+│   ├── foundations/           # color, typography, spacing, shape, elevation, motion, grid
+│   ├── components/<Componente>/<Componente>.spec.md
+│   ├── patterns/
+│   └── templates/
+├── product/                   # ecosystem.md, personas/, journeys/, flows/
+├── decisions/                 # DEC-NNN
+├── ops/                       # processo de Design Ops
+├── skills/
+├── mcp/
+└── _meta/
+    ├── templates/             # um template por tipo de registro e de proposta
+    ├── schemas/               # front matter obrigatório
+    ├── governance/owners.yaml # donos por pasta, agnóstico de plataforma
+    ├── adapters/              # como ligar a base a GitHub, GitLab, Bitbucket
+    └── glossary.md
 ```
 
 Cada pasta tem um `README.md` explicando por que ela existe, o que entra, o que não entra e quem é dono.
 
-## Conceitos-chave
+## Registros
 
-- **Registro:** um arquivo Markdown com front matter (`kind`, `id`, `authority`, `owners`...) que diz o que vale hoje, por quê, quem é dono e como verificar. Templates em [`_meta/templates/`](_meta/templates/).
-- **Autoridade:** `draft` não governa, `current` governa, `archived` traz motivo e substituto. Só `current` vale para agentes e revisores.
-- **Tokens são normativos, prosa é racional:** valores exatos ficam em tokens [DTCG 2025.10](https://www.designtokens.org/tr/2025.10/); o porquê fica em Markdown ao lado.
-- **Regras com força declarada:** MUST, MUST NOT, SHOULD, SHOULD NOT.
-- **Fonte única, saídas geradas:** `DESIGN.md` por marca, `llms.txt`, índice do `AGENTS.md` e respostas do MCP são gerados a partir dos registros. Ninguém edita saída gerada à mão.
+Cada decisão é um **registro canônico**: um arquivo que diz o que vale hoje, por quê, quem é dono e como verificar. Três regras de escrita:
 
-## Como contribuir (v0)
+- **Tokens são normativos, prosa é racional.** O valor exato fica em token DTCG; o porquê fica em Markdown ao lado.
+- **Cada regra declara sua força:** MUST, MUST NOT, SHOULD, SHOULD NOT, com exemplo e contraexemplo.
+- **O registro descreve o sistema, não o projeto:** presente do indicativo, sem histórico, pesquisa ou status.
 
-Enquanto estivermos na v0:
+Front matter mínimo (schema em [`_meta/schemas/`](_meta/schemas/), templates em [`_meta/templates/`](_meta/templates/)):
 
-- Commits vão direto na `main`, sem PR obrigatório.
-- Donos ainda não definidos: o [CODEOWNERS](.github/CODEOWNERS) tem placeholders.
-- Sem CI ou automação. As saídas "geradas" ficam como placeholders.
+```yaml
+---
+kind: principle | brand | foundation | component | pattern | decision | process | ...
+id: experience:XP3
+authority: draft | current | archived
+owners: [<pessoa-ou-time>]
+approved_by: null
+approved_at: null
+applies_to: [brand:<marca>]   # ou all
+references: [system:foundations/color, brand:<marca>/voice]
+superseded_by: null
+---
+```
 
-A partir da v1 (primeiro uso em produto real), toda mudança entra por branch e PR, revisada pelos donos da camada. O processo completo está em [`ops/`](ops/).
+## Regras de governança
 
-Para criar um registro novo:
+1. **Só `current` governa.** Agentes e revisores ignoram `draft` e `archived`.
+2. **Donos por camada**, declarados em [`_meta/governance/owners.yaml`](_meta/governance/owners.yaml). Mudar um registro `current` exige aprovação de dono.
+3. **Dependência numa direção só:** Marca → Experiência → Sistema → Produto.
+4. **Fonte única, saídas geradas:** `DESIGN.md` por marca, `llms.txt`, índice do `AGENTS.md` e respostas do MCP são gerados a partir dos registros. Ninguém edita saída gerada à mão.
+5. **Validação automática** de schema, links, DTCG e contraste (a implementar; ver abaixo).
+6. **Pesquisa fora do registro:** comparações e alternativas vão para `decisions/`.
+
+O **como** (fluxo de proposta, revisão e promoção, portão para agentes, rituais) está em [`ops/`](ops/), detalhado no documento [Design Ops para Design Agêntico](https://claude.ai/artifact/5BbUSrGFPZJh3DDTVhCWMp).
+
+## Estado da v0
+
+- Mudanças entram direto na branch principal, sem proposta formal.
+- Donos ainda não definidos: `owners.yaml` tem placeholders.
+- Sem automação: validação manual e saídas geradas como placeholders.
+- Integração com a plataforma Git (arquivo de donos, templates de proposta) fica para quando a plataforma estiver definida; o caminho está em [`_meta/adapters/`](_meta/adapters/).
+
+## Como criar um registro
 
 1. Copie o template do tipo certo em [`_meta/templates/`](_meta/templates/).
-2. Preencha o front matter, começando com `authority: draft`.
-3. Escreva no presente do indicativo, com regras MUST/SHOULD, exemplo e contraexemplo.
-4. Pesquisa e alternativas descartadas vão para um registro de decisão em [`decisions/`](decisions/), não para o registro.
+2. Preencha o front matter com `authority: draft`.
+3. Escreva no presente, com regras MUST/SHOULD, exemplo e contraexemplo.
+4. Se a mudança atravessa camadas, acompanhe com um registro em [`decisions/`](decisions/).
 
 ## Versionamento
 
-[SemVer](https://semver.org/lang/pt-BR/) aplicado à base. Em 0.x as regras ainda podem mudar. Mudança de regra sobe o MINOR, correção de redação sobe o PATCH. A 1.0.0 marca o primeiro uso em um produto real. Histórico em [CHANGELOG.md](CHANGELOG.md).
+[SemVer](https://semver.org/lang/pt-BR/) aplicado à base. Em 0.x as regras ainda podem mudar; mudança de regra sobe o MINOR, correção de redação sobe o PATCH. A 1.0.0 marca o primeiro uso em um produto real. Histórico em [CHANGELOG.md](CHANGELOG.md).

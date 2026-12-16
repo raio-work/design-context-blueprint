@@ -25,4 +25,4 @@ Sem esta camada, o Design System vira só uma biblioteca de peças, e o agente n
 
 - Pode referenciar `brands/`. Não referencia `system/` nem `product/`.
 - Quando a regra é por marca, use `applies_to: [brand:<marca>]`.
-- Dono: design owners de experiência (placeholder no CODEOWNERS).
+- Dono: design owners de experiência (placeholder em `_meta/governance/owners.yaml`).

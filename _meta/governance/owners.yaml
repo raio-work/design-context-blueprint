@@ -1,0 +1,31 @@
+# Donos por pasta do Design Context.
+# Fonte única, agnóstica de plataforma. Arquivos de donos da plataforma Git
+# (CODEOWNERS etc.) são derivados daqui. Ver _meta/adapters/.
+#
+# v0: DONOS AINDA NÃO DEFINIDOS. Troque <a-definir> pelo time ou papel real.
+# A regra mais específica (caminho mais longo) vence.
+
+version: 0.1.0
+
+roles:
+  design-ops: <a-definir>
+  marca: <a-definir>
+  experiencia: <a-definir>
+  design-system: <a-definir>
+  engenharia-ds: <a-definir>
+  produto: <a-definir>
+
+paths:
+  "/":                     [design-ops]          # padrão para o que não tiver dono específico
+  "/brands/":              [marca]               # uma entrada por marca quando houver mais de uma: "/brands/<marca>/"
+  "/experience/":          [experiencia]
+  "/system/":              [design-system]
+  "/system/tokens/":       [design-system, engenharia-ds]
+  "/system/components/":   [design-system, engenharia-ds]
+  "/product/":             [produto]
+  "/decisions/":           [design-ops]          # decisão entre camadas também exige os donos das camadas afetadas
+  "/ops/":                 [design-ops]
+  "/skills/":              [design-ops]
+  "/mcp/":                 [engenharia-ds]
+  "/_meta/":               [design-ops]
+  "/AGENTS.md":            [design-ops]

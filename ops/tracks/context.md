@@ -12,7 +12,7 @@ superseded_by: null
 
 # Trilha 1. Estudo e evolução do Design Context
 
-Qualquer mudança de Marca, Experiência ou Design System vira uma proposta escrita, submetida por PR e revisada pelo dono do assunto.
+Qualquer mudança de Marca, Experiência ou Design System vira uma proposta de mudança escrita (PR/MR, conforme a plataforma), revisada pelo dono do assunto.
 
 ## Gatilhos
 
@@ -24,7 +24,7 @@ Qualquer mudança de Marca, Experiência ou Design System vira uma proposta escr
 ## Fluxo
 
 1. **Estudar.** Explorar com o meio que fizer sentido. Gerar duas ou três direções. Nada aqui governa.
-2. **Escrever a proposta.** PR (template `proposta-de-contexto.md`) com o registro em `draft`, os tokens afetados e, se atravessa camadas, um `DEC-NNN` em `decisions/`.
+2. **Escrever a proposta.** Proposta (template `_meta/templates/change-proposal.md`) com o registro em `draft`, os tokens afetados e, se atravessa camadas, um `DEC-NNN` em `decisions/`.
 3. **Revisar.** O dono aprova, pede mudanças ou deixa considerações para a próxima rodada.
 4. **Promover.** O registro vira `current`; o anterior vira `archived` com `superseded_by`.
 5. **Distribuir.** Saídas regeneradas (DESIGN.md, llms.txt, AGENTS.md, MCP) e entrada no CHANGELOG.

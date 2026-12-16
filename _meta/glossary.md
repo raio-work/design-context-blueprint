@@ -29,7 +29,8 @@ Um nome único para cada conceito. Agentes e pessoas usam estes termos, e não s
 | Relatório de lacuna | Aviso de que o contexto não cobre um caso (gap report) |
 | Trilha 1 | Fluxo de quem cuida do Design Context |
 | Trilha 2 | Fluxo de quem consome o Design Context para construir produto |
-| Design owner | Dono de uma camada, declarado no CODEOWNERS |
+| Proposta de mudança | Branch com registros alterados submetida para revisão dos donos (PR no GitHub/Bitbucket, MR no GitLab) |
+| Design owner | Dono de uma camada, declarado em `_meta/governance/owners.yaml` |
 
 ## Termos de produto
 

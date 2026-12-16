@@ -34,4 +34,4 @@ Cada marca tem a sua pasta. Uma base pode ter uma marca só ou várias (multi-ma
 ## Regras
 
 - Esta camada não referencia nenhuma outra (é o topo da cadeia).
-- Dono: time de marca (placeholder no CODEOWNERS).
+- Dono: time de marca (placeholder em `_meta/governance/owners.yaml`).

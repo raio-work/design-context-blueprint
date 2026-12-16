@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/raio-work/design-context-blueprint/_meta/schemas/record.schema.json",
+  "$id": "urn:design-context:schema:record:0.1",
   "title": "Front matter de registro do Design Context",
   "type": "object",
   "required": ["kind", "id", "authority", "owners", "approved_by", "approved_at", "applies_to", "references", "superseded_by"],

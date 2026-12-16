@@ -10,4 +10,6 @@ A base precisa de regras sobre si mesma: como um registro é escrito, que campos
 | --- | --- |
 | `templates/` | Um template por tipo de registro, para copiar |
 | `schemas/` | Schema do front matter obrigatório |
+| `governance/owners.yaml` | Donos por pasta, fonte única e agnóstica de plataforma |
+| `adapters/` | Como ligar a base a GitHub, GitLab, Bitbucket sem mudar o núcleo |
 | `glossary.md` | Nome único para cada conceito da base e do ecossistema |

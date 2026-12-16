@@ -27,4 +27,4 @@ O Design System é **neutro de marca**: ele controla comportamento, acessibilida
 
 - Pode referenciar `brands/` e `experience/`. Não referencia `product/`.
 - MUST NOT usar valor cru em fundamentos ou componentes; sempre um token.
-- Dono: design owners do DS, com engenharia em tokens de componente e código.
+- Dono: design owners do DS, com engenharia em tokens de componente e código (placeholder em `_meta/governance/owners.yaml`).

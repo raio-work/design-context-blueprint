@@ -15,7 +15,7 @@ superseded_by: null
 ## Para quem cuida do Design Context
 
 - Escrever registros que o agente consegue seguir: presente do indicativo, força declarada, exemplo e contraexemplo.
-- Uma decisão por PR, com racional e evidência.
+- Uma decisão por proposta, com racional e evidência.
 - Revisar dentro de um prazo combinado.
 - Triar lacunas com frequência: proposta, regra nova ou "não faremos".
 - Manter o portão calibrado.

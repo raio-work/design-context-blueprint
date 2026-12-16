@@ -20,7 +20,7 @@ O vocabulário de produto (nome único para cada conceito) fica no glossário gl
 ## O que não entra
 
 - Código de produto: fica no repositório de cada produto, que consome este contexto pelo AGENTS.md gerado, MCP ou Skills.
-- Briefs e explorações em andamento: abra uma issue com o template "Brief de exploração". Onde arquivar explorações é uma pendência da v0.2.0 do Design Ops.
+- Briefs e explorações em andamento: use o template [`_meta/templates/exploration-brief.md`](../_meta/templates/exploration-brief.md). Onde arquivar explorações é uma pendência da v0.2.0 do Design Ops.
 
 ## Regras
 

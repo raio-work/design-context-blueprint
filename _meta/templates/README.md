@@ -21,7 +21,15 @@ Para que todo registro de um mesmo tipo tenha a mesma forma. Isso ajuda pessoas 
 | `process.md` | `process` | `ops/` |
 | `SKILL.md` | (Agent Skill) | `skills/<nome>/` |
 
-Templates de PR e de issue ficam em [`.github/`](../../.github/). Tokens seguem DTCG e têm exemplo em `brand/tokens/`.
+### Templates de processo (agnósticos de plataforma)
+
+| Template | Para quê |
+| --- | --- |
+| `change-proposal.md` | Proposta de mudança no Design Context (descrição de PR/MR) |
+| `gap-report.md` | Relatório de lacuna |
+| `exploration-brief.md` | Brief de exploração de jornada |
+
+Para usar os templates de processo como templates nativos de uma plataforma Git, veja [`../adapters/`](../adapters/). Tokens seguem DTCG e têm exemplo em `brand/tokens/`.
 
 ## Como usar
 

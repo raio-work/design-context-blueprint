@@ -2,16 +2,17 @@
 
 Instrução canônica para qualquer agente (Claude Code, Cursor, Copilot, Stitch, servidores MCP) que leia ou altere este repositório, ou que construa produto a partir dele. Outros arquivos de instrução (como `CLAUDE.md`) apenas apontam para cá.
 
-> **v0.1.2 · estrutura.** A base ainda não tem registros `current`. Enquanto isso for verdade, não há decisão de design vigente: não invente valores, componentes ou regras de marca a partir deste repositório.
+> **v0.2.0 · estrutura.** A base ainda não tem registros `current`. Enquanto isso for verdade, não há decisão de design vigente: não invente valores, componentes ou regras de marca a partir deste repositório.
 
 ## O que é este repositório
 
-Um **Design Context**: decisões de design de uma ou mais marcas, escritas como registros Markdown com front matter e tokens DTCG. Quatro camadas, com dependência numa direção só:
+Um **Design Context**: decisões de design de uma ou mais marcas, escritas como registros Markdown com front matter e tokens DTCG. Cinco camadas, com dependência numa direção só:
 
 1. `brands/` Marca
-2. `experience/` Experiência (princípios, look & feel, conteúdo, acessibilidade, estados)
-3. `system/` Design System (tokens, fundamentos, componentes, padrões, templates)
-4. `product/` Produto e jornadas
+2. `concept/` Concept (visão, look & feel, referências, fluxos-chave, passagem para o DS)
+3. `guidelines/` Guidelines (princípios, acessibilidade, usabilidade, conteúdo, estados)
+4. `system/` Design System (tokens, fundamentos, componentes, padrões, templates, mural)
+5. `product/` Produto e jornadas
 
 Transversais: `docs/` (orientação, não governa), `decisions/` (decisões entre camadas), `ops/` (processo), `skills/`, `mcp/`, `_meta/` (templates, schemas, donos, glossário, adaptadores de plataforma).
 
@@ -21,6 +22,8 @@ Transversais: `docs/` (orientação, não governa), `decisions/` (decisões entr
 - MUST tratar tokens (`*.tokens.json`) como normativos e a prosa como racional. Em conflito, o token vence e o conflito é reportado.
 - MUST respeitar a força declarada nas regras: MUST, MUST NOT, SHOULD, SHOULD NOT.
 - MUST NOT tratar `docs/` como regra. São documentos de orientação; em conflito com um registro `current`, o registro vence.
+- MUST NOT usar `concept/` como fonte para construir tela de produto, mesmo quando `current`. O concept orienta a construção do Design System. Para compor produto, use `system/`, começando por `system/mural/`.
+- MUST, no mural, usar o registro da pasta do tema quando existir; o que o tema não define vem de `system/mural/_shared/`.
 - MUST NOT inferir aprovação de merge, silêncio ou uso. Aprovação está em `approved_by` e `approved_at`.
 - SHOULD resolver referências (`references:`) antes de agir sobre um registro.
 - Um registro `archived` aponta para o substituto em `superseded_by`. Siga para o substituto.
@@ -40,14 +43,14 @@ Transversais: `docs/` (orientação, não governa), `decisions/` (decisões entr
 - MUST partir do template do tipo em `_meta/templates/` e preencher o front matter definido em `_meta/schemas/record.schema.json`.
 - MUST criar registros novos como `authority: draft`. Só uma pessoa dona da camada promove para `current`.
 - MUST escrever no presente do indicativo, descrevendo o sistema, não o projeto. Sem histórico, pesquisa ou status no corpo.
-- MUST NOT referenciar uma camada de baixo a partir de uma de cima (ex.: `brands/` não referencia `system/`).
+- MUST NOT referenciar uma camada de baixo a partir de uma de cima (ex.: `brands/` não referencia `system/`). Única exceção: `concept/handoff.md`, que aponta o destino de cada decisão do concept.
 - MUST NOT editar saídas geradas: `llms.txt`, `brands/*/DESIGN.md`, trechos marcados como gerados neste arquivo.
 - SHOULD incluir exemplo e contraexemplo em cada regra.
 - Mudança que atravessa camadas MUST vir com um registro de decisão em `decisions/`.
 
 ## Convenções
 
-- Ids: `<camada>:<caminho>` (ex.: `experience:XP3`, `system:components/Button`, `brand:<marca>/voice`). Decisões: `DEC-NNN`. Decisões de Ops: `OPS-NNN`.
+- Ids: `<camada>:<caminho>` (ex.: `guidelines:XP3`, `system:components/Button`, `brand:<marca>/voice`). Decisões: `DEC-NNN`. Decisões de Ops: `OPS-NNN`.
 - Arquivos e pastas em inglês, kebab-case; componentes em PascalCase. Conteúdo em pt-BR.
 - Tokens: DTCG 2025.10, extensão `.tokens.json`.
 - Branches (a partir da v1): `<usuario>/<assunto>-<descricao-curta>`.

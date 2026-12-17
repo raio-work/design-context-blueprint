@@ -1,6 +1,6 @@
 ---
-kind: principle
-id: experience:look-and-feel
+kind: concept
+id: concept:look-and-feel
 authority: draft
 owners: []
 approved_by: null
@@ -12,7 +12,7 @@ superseded_by: null
 
 # Look & feel
 
-> Esqueleto v0.1.0. A preencher a partir da marca de referência.
+> Esqueleto v0.2.0. A preencher a partir da marca de referência.
 
 ## Densidade
 
@@ -38,6 +38,10 @@ superseded_by: null
 
 <!-- a preencher -->
 
-## Referências visuais normativas
+## Variações por marca e tema
 
 <!-- a preencher -->
+
+## Referências visuais
+
+<!-- apontar para references/ -->

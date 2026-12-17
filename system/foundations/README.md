@@ -6,7 +6,7 @@ Tokens dizem **qual** valor usar; fundamentos dizem **como e quando** usar cada 
 
 ## O que entra
 
-Um registro `kind: foundation` por família: `color.md`, `typography.md`, `spacing.md`, `shape.md`, `elevation.md`, `motion.md`, `grid.md`. Cada um referencia os tokens que governa e as regras de experiência de onde vem.
+Um registro `kind: foundation` por família: `color.md`, `typography.md`, `spacing.md`, `shape.md`, `elevation.md`, `motion.md`, `grid.md`. Cada um referencia os tokens que governa e os registros de concept e guidelines de onde vem.
 
 ## Regras
 

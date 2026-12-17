@@ -6,7 +6,8 @@
 
 ## Camadas
 - [Marcas](brands/README.md)
-- [Experiência](experience/README.md)
+- [Concept](concept/README.md): orienta o Design System, não é fonte para tela de produto
+- [Guidelines](guidelines/README.md)
 - [Design System](system/README.md)
 - [Produto e jornadas](product/README.md)
 

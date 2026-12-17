@@ -36,4 +36,4 @@ verified_by: []              # opcional
 
 ## Origem
 
-<!-- Ids dos registros de marca e experiência de onde esta família deriva. -->
+<!-- Ids dos registros de marca, concept e guidelines de onde esta família deriva. -->

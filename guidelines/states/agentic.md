@@ -1,6 +1,6 @@
 ---
 kind: principle
-id: experience:states/system
+id: guidelines:states/agentic
 authority: draft
 owners: []
 approved_by: null
@@ -10,26 +10,26 @@ references: []
 superseded_by: null
 ---
 
-# Estados do sistema
+# Estados agênticos
 
 > Esqueleto v0.1.0. A preencher a partir da marca de referência.
 
-## Carregando
+## Pensando
 
 <!-- a preencher -->
 
-## Vazio
+## Transmitindo
 
 <!-- a preencher -->
 
-## Erro
+## Executando ferramenta
 
 <!-- a preencher -->
 
-## Sucesso
+## Aguardando confirmação
 
 <!-- a preencher -->
 
-## Offline
+## Falha do agente
 
 <!-- a preencher -->

@@ -21,7 +21,7 @@ Template: [`_meta/templates/SKILL.md`](../_meta/templates/SKILL.md).
 | --- | --- |
 | `aplicar-tom-de-voz` | Revisar ou escrever texto na voz da marca |
 | `gerar-tela` | Compor uma tela com componentes e tokens existentes, respeitando o portão |
-| `revisar-acessibilidade` | Checar uma tela ou componente contra `experience/accessibility.md` |
+| `revisar-acessibilidade` | Checar uma tela ou componente contra `guidelines/accessibility.md` |
 | `criar-registro` | Criar um registro novo a partir do template certo |
 | `reportar-lacuna` | Abrir um relatório de lacuna quando o contexto não cobre o caso |
 

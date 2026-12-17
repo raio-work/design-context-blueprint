@@ -46,7 +46,7 @@ verified_by: []              # opcional
 
 ## Conteúdo
 
-<!-- Regras de texto: comprimento, verbo, maiúsculas. Referência a experience/content.md -->
+<!-- Regras de texto: comprimento, verbo, maiúsculas. Referência a guidelines/content.md -->
 
 ## Teclado
 

@@ -1,6 +1,6 @@
 ---
 kind: principle
-id: experience:states/agentic
+id: guidelines:content
 authority: draft
 owners: []
 approved_by: null
@@ -10,26 +10,28 @@ references: []
 superseded_by: null
 ---
 
-# Estados agênticos
+# Conteúdo e UX writing
 
 > Esqueleto v0.1.0. A preencher a partir da marca de referência.
 
-## Pensando
+Só regras de escrita que valem para qualquer marca e produto. Tom de voz fica em `brands/<marca>/voice.md`; vocabulário de produto, em `_meta/glossary.md`.
+
+## Princípios de escrita
 
 <!-- a preencher -->
 
-## Transmitindo
+## Mensagens de erro
 
 <!-- a preencher -->
 
-## Executando ferramenta
+## Estados vazios
 
 <!-- a preencher -->
 
-## Aguardando confirmação
+## Confirmações
 
 <!-- a preencher -->
 
-## Falha do agente
+## Rótulos de interface
 
 <!-- a preencher -->

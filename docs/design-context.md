@@ -6,12 +6,13 @@ Dec 16, 2026 · @Alexander Arrebola
 
 ## Versão
 
-**v0.1.0** · primeira versão oficial. Documento par: [Design Ops para Design Agêntico](design-ops.md), que define como o time estuda, propõe e aprova mudanças neste contexto e como o produto é construído a partir dele.
+**v0.2.0** · cinco camadas, com Concept, Guidelines e Mural. Documento par: [Design Ops para Design Agêntico](design-ops.md), que define como o time estuda, propõe e aprova mudanças neste contexto e como o produto é construído a partir dele.
 
 Versionamento: [SemVer](https://semver.org/lang/pt-BR/) aplicado ao texto. Em 0.x as regras ainda podem mudar; mudança de regra sobe o MINOR, correção de redação sobe o PATCH.
 
 | Versão | Data | Mudança |
 | --- | --- | --- |
+| 0.2.0 | 17/12/2026 | Experiência se divide em Concept e Guidelines; o Design System ganha o Mural. Ver [DEC-001](../decisions/DEC-001-concept-guidelines-mural.md) |
 | 0.1.0 | 16/12/2026 | Primeira versão: assets por camada, nome da base, arquitetura e governança no GitHub, pasta ops/ para o processo de Design Ops |
 
 ## Compromisso do projeto
@@ -22,7 +23,7 @@ Tudo abaixo é avaliado contra esse compromisso: cada decisão de design precisa
 
 ## Resumo
 
-1. **Assets a agentificar:** quatro camadas, em ordem de dependência: Marca → Experiência (princípios + look & feel) → Design System (tokens, fundamentos, componentes, padrões) → Produto e jornadas. Cada decisão vira um registro em Markdown com metadados (id, dono, status de autoridade, referências), e os valores exatos viram tokens no formato DTCG.
+1. **Assets a agentificar:** cinco camadas, em ordem de dependência: Marca → Concept (visão + look & feel) → Guidelines (princípios, acessibilidade, usabilidade) → Design System (tokens, fundamentos, componentes, padrões, mural) → Produto e jornadas. Cada decisão vira um registro em Markdown com metadados (id, dono, status de autoridade, referências), e os valores exatos viram tokens no formato DTCG.
 2. **Nome:** o mercado ainda não tem um nome único. Os termos mais frequentes em 2026 são **design context** (Atlassian, Figma, DESIGN.md) e **AI-ready / agent-ready design system** (Meta Astryx, Smashing). "Brain", "Harness" e "Canonicals" não aparecem como prática de mercado. Recomendação: chamar a base de **Design Context** (Contexto de Design) e manter Design System como uma das camadas.
 3. **Arquitetura:** começar com **um monorepo de conhecimento**, com registros tipados, status draft / current / archived, donos por pasta (CODEOWNERS) e saídas geradas para agentes (AGENTS.md, DESIGN.md por marca, llms.txt, MCP, Skills). Separar repositórios só quando dono, visibilidade ou ciclo de release divergirem. É o modelo do Astryx.
 
@@ -43,19 +44,32 @@ Agentificar significa transformar cada decisão em um **registro canônico**: um
 | Identidade visual | Regras de logo, paleta, tipografia de marca, iconografia, ilustração, fotografia, com do e don't | Markdown + assets com texto alternativo |
 | Tokens primitivos de marca | Valores crus: cores, famílias tipográficas, raios assinatura | DTCG JSON |
 
-### Camada 2. Experiência (o Conceito)
+### Camada 2. Concept (a visão)
+
+Vem antes do Design System e orienta a construção dele. Não contempla regra de negócio, fluxo completo nem tela final, e nunca é fonte para construir produto.
+
+| Asset | O que registrar | Formato |
+| --- | --- | --- |
+| Visão | Desafios, aprendizados do Discovery e como a experiência pode vir a ser | Markdown |
+| Look & feel | Densidade, hierarquia, contraste, forma, elevação, personalidade de motion, variações por marca e tema | Markdown + referências visuais descritas |
+| Fluxos-chave | De 5 a 10 fluxos que exploram navegação, hierarquia, tipos de jornada e interação | Markdown + imagens descritas |
+| Passagem para o DS | O que foi adotado, adaptado ou descartado, e por quê | Markdown |
+
+### Camada 3. Guidelines (as regras)
+
+Só o que não muda quando mudam a marca ou o produto.
 
 | Asset | O que registrar | Formato |
 | --- | --- | --- |
 | Princípios da experiência digital | Cada princípio com id (XP1, XP2...), enunciado testável em MUST ou SHOULD, exemplo e contraexemplo | Markdown |
-| Look & feel | Densidade, hierarquia, contraste, forma, elevação, personalidade de motion: como a marca vira interface | Markdown + referências visuais normativas |
-| Conteúdo e UX writing | Mensagens, erros, estados vazios, confirmações | Markdown |
 | Acessibilidade como intenção | O que precisa ser percebido em cada estado, além do mínimo técnico | Markdown |
+| Usabilidade | Orientação, controle, prevenção de erro, interrupção | Markdown |
+| Conteúdo e UX writing | Regras universais de mensagens, erros, estados vazios, confirmações | Markdown |
 | Estados | Do usuário, do sistema e do agente (pensando, transmitindo, executando ferramenta) | Markdown |
 
-O Astryx tem um exemplo direto dessa camada: a pasta [docs/design](https://github.com/meta/astryx/blob/main/docs/design/README.md) guarda a intenção visual e de interação, de dono humano (hierarquia espacial, tipografia, cor, motion, iconografia), e separa estados em três registros: do usuário, do sistema e agênticos.
+O Astryx tem um exemplo próximo dessas duas camadas, reunidas em uma só: a pasta [docs/design](https://github.com/meta/astryx/blob/main/docs/design/README.md) guarda a intenção visual e de interação, de dono humano (hierarquia espacial, tipografia, cor, motion, iconografia), e separa estados em três registros: do usuário, do sistema e agênticos.
 
-### Camada 3. Design System
+### Camada 4. Design System
 
 | Asset | O que registrar | Formato |
 | --- | --- | --- |
@@ -64,8 +78,9 @@ O Astryx tem um exemplo direto dessa camada: a pasta [docs/design](https://githu
 | Componentes | Intenção, anatomia, estados, variações permitidas e proibidas, teclado, acessibilidade, API | Markdown por componente + código |
 | Famílias e padrões | Contratos entre componentes irmãos; fluxos como confirmação destrutiva, formulário, busca | Markdown |
 | Templates | Composição de página e de bloco | Markdown + código |
+| Mural | Referência oficial de composição: navegação, intervenção, tipos de jornada, feedbacks e os fluxos-chave refeitos com o DS. Base comum, com exceções por tema | Markdown |
 
-### Camada 4. Produto e jornadas (fase seguinte)
+### Camada 5. Produto e jornadas (fase seguinte)
 
 Mapa do ecossistema de produtos, personas, jornadas e fluxos como especificações, mais um glossário que dá nome único a cada conceito. É o que leva o "do conceito à exploração de jornadas" do compromisso para dentro do código.
 
@@ -90,7 +105,7 @@ Sobre as opções levantadas:
 - **Brain Design:** não encontrei uso de mercado. Funciona como metáfora interna, não como prática.
 - **Canonicals Design System:** "canônico" descreve bem o status de cada registro (o Astryx fala em "canonical owner"), mas como nome confunde a base inteira com o DS, que é só uma camada dela.
 
-**Recomendação:** **Design Context** (Contexto de Design) para a base inteira, com as camadas Brand, Experience, Design System e Product dentro dela. É o termo de Atlassian, Figma e Google, descreve o que a base faz e não prende a base a um formato. Um nome proprietário pode vir por cima, como Astryx é para a Meta.
+**Recomendação:** **Design Context** (Contexto de Design) para a base inteira, com as camadas Brand, Concept, Guidelines, Design System e Product dentro dela. É o termo de Atlassian, Figma e Google, descreve o que a base faz e não prende a base a um formato. Um nome proprietário pode vir por cima, como Astryx é para a Meta.
 
 ## 3. Como o Astryx organiza as decisões
 
@@ -156,17 +171,24 @@ design-context/
 │       ├── tokens/primitives.tokens.json
 │       ├── assets/            # referências normativas com alt text
 │       └── DESIGN.md          # gerado: snapshot portátil da marca
-├── experience/
-│   ├── principles.md          # XP1..XPn, testáveis
+├── concept/                   # visão: orienta o DS, não é fonte para produto
+│   ├── vision.md
 │   ├── look-and-feel.md
-│   ├── content.md
+│   ├── references/
+│   ├── flows/                 # 5 a 10 fluxos-chave
+│   └── handoff.md             # adotado, adaptado ou descartado no DS
+├── guidelines/                # regras para qualquer marca e produto
+│   ├── principles.md          # XP1..XPn, testáveis
 │   ├── accessibility.md
+│   ├── usability.md
+│   ├── content.md
 │   └── states/                # user.md, system.md, agentic.md
 ├── system/
 │   ├── tokens/                # semantic, component, resolver.json (marca × modo)
 │   ├── foundations/           # color.md, typography.md, spacing.md, motion.md
 │   ├── components/<Componente>/<Componente>.spec.md
 │   ├── patterns/
+│   ├── mural/                 # _shared/ + exceções por tema
 │   └── templates/
 ├── product/                   # fase seguinte: ecossistema, personas, jornadas
 ├── decisions/                 # registros de decisão entre camadas
@@ -183,8 +205,8 @@ Front matter mínimo de cada registro, adaptado do Astryx:
 
 ```yaml
 ---
-kind: principle | brand | foundation | component | pattern | decision
-id: experience:XP3
+kind: brand | concept | principle | foundation | component | pattern | decision
+id: guidelines:XP3
 authority: draft | current | archived
 owners: [<pessoa-ou-time>]
 approved_by: null
@@ -198,8 +220,8 @@ superseded_by: null
 ### Regras de governança
 
 1. **Só `current` governa.** Agentes e revisores ignoram `draft` e `archived`, e o AGENTS.md diz isso explicitamente.
-2. **Donos por camada no CODEOWNERS:** marca (time de marca), experiência e sistema (design), tokens de componente e código (design + engenharia). Mudar um registro `current` exige aprovação de dono.
-3. **Dependência numa direção só:** Marca → Experiência → Sistema → Produto. Uma camada referencia a de cima, nunca o contrário.
+2. **Donos por camada no CODEOWNERS:** marca (time de marca), concept, guidelines e sistema (design), tokens de componente e código (design + engenharia). Mudar um registro `current` exige aprovação de dono.
+3. **Dependência numa direção só:** Marca → Concept → Guidelines → Design System → Produto. Uma camada referencia a de cima, nunca o contrário. Única exceção: `concept/handoff.md`, que aponta o destino de cada decisão.
 4. **Fonte única, saídas geradas:** DESIGN.md por marca, llms.txt, índice do AGENTS.md e respostas do MCP são gerados em CI a partir dos registros e tokens. Ninguém edita saída gerada à mão.
 5. **Validação em CI:** schema do front matter, links entre registros, DTCG válido, contraste WCAG e um teste com agente, no estilo dos vibe tests do Astryx, que mede se a base produz telas corretas.
 6. **Pesquisa fora do registro:** comparações e benchmarks vão para `decisions/` ou para um doc à parte; o registro guarda só a conclusão.

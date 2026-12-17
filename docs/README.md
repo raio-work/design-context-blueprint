@@ -12,8 +12,8 @@ A partir da v0.1.2 do blueprint, **estes arquivos são a fonte oficial** dos doi
 
 | Documento | Versão | Objetivo |
 | --- | --- | --- |
-| [Agent-Ready Design Context](design-context.md) | 0.1.0 | Define **o que** é a base e como ela se organiza: quais assets agentificar em cada camada (Marca, Experiência, Design System, Produto), por que o nome "Design Context", como o Astryx e outras referências organizam decisões, e a arquitetura e as regras de governança recomendadas. É a referência para a estrutura deste repositório |
-| [Design Ops para Design Agêntico](design-ops.md) | 0.1.1 | Define **como** a base evolui e é consumida: as duas trilhas (quem cuida e quem consome o Design Context), princípios de operação, o portão do AGENTS.md, papéis e convenções de controle de versão, boas práticas e pendências. É a referência para a pasta [`ops/`](../ops/) |
+| [Agent-Ready Design Context](design-context.md) | 0.2.0 | Define **o que** é a base e como ela se organiza: quais assets agentificar em cada camada (Marca, Concept, Guidelines, Design System, Produto), por que o nome "Design Context", como o Astryx e outras referências organizam decisões, e a arquitetura e as regras de governança recomendadas. É a referência para a estrutura deste repositório |
+| [Design Ops para Design Agêntico](design-ops.md) | 0.1.2 | Define **como** a base evolui e é consumida: as duas trilhas (quem cuida e quem consome o Design Context), princípios de operação, o portão do AGENTS.md, papéis e convenções de controle de versão, boas práticas e pendências. É a referência para a pasta [`ops/`](../ops/) |
 
 Os dois são pares: o Design Context diz o que está decidido e onde mora; o Design Ops diz como o time estuda, propõe e aprova mudanças.
 

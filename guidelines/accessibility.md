@@ -1,6 +1,6 @@
 ---
 kind: principle
-id: experience:content
+id: guidelines:accessibility
 authority: draft
 owners: []
 approved_by: null
@@ -10,26 +10,26 @@ references: []
 superseded_by: null
 ---
 
-# Conteúdo e UX writing
+# Acessibilidade como intenção
 
 > Esqueleto v0.1.0. A preencher a partir da marca de referência.
 
-## Princípios de escrita
+## Nível de conformidade
 
 <!-- a preencher -->
 
-## Mensagens de erro
+## O que precisa ser percebido
 
 <!-- a preencher -->
 
-## Estados vazios
+## Teclado e foco
 
 <!-- a preencher -->
 
-## Confirmações
+## Leitores de tela
 
 <!-- a preencher -->
 
-## Vocabulário de interface
+## Movimento reduzido
 
 <!-- a preencher -->

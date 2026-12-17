@@ -13,7 +13,7 @@ Um servidor que lê os registros `current` e os tokens resolvidos deste reposit�
 | `list_components` | Índice compacto de componentes |
 | `get_component` | Contrato de um componente |
 | `get_tokens` | Tokens resolvidos para uma marca e um modo |
-| `get_principles` | Princípios de experiência aplicáveis |
+| `get_principles` | Princípios de `guidelines/` aplicáveis |
 | `report_gap` | Abre um relatório de lacuna |
 
 Referências: [shadcn MCP](https://ui.shadcn.com/docs/mcp), [WordPress design-system-mcp](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-design-system-mcp/).
@@ -23,4 +23,5 @@ Referências: [shadcn MCP](https://ui.shadcn.com/docs/mcp), [WordPress design-sy
 ## Regras
 
 - O servidor só serve `authority: current`.
+- Registros de `concept/` só são servidos para trabalho no Design System, nunca para construir produto.
 - Nunca é fonte de verdade: é uma saída gerada a partir dos registros.

@@ -18,7 +18,7 @@ O repositório Git guarda a verdade de design: este repositório para as decisõ
 
 | Papel | Conta na plataforma Git | Onde trabalha | Como entrega | Quem revisa |
 | --- | --- | --- | --- | --- |
-| Dono de decisão (Marca, Experiência, DS) | Sim, com chave SSH e token próprios | Este repositório | Branch + proposta de mudança; revisa propostas da sua camada | Outro dono da camada ou das afetadas |
+| Dono de decisão (Marca, Concept, Guidelines, DS) | Sim, com chave SSH e token próprios | Este repositório | Branch + proposta de mudança; revisa propostas da sua camada | Outro dono da camada ou das afetadas |
 | Designer em design to code | Não precisa | Ferramenta visual conectada | Artefato; processo agêntico abre a proposta com crédito ao designer | Responsável pelo código do produto |
 | Designer em design in code | Sim | Repositório do produto | Branch em seu nome; proposta de mudança | Responsável pelo código do produto |
 | Responsável pelo código do produto | Sim | Repositório do produto | Revisa e aprova | — |

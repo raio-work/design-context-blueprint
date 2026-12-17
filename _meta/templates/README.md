@@ -10,10 +10,11 @@ Para que todo registro de um mesmo tipo tenha a mesma forma. Isso ajuda pessoas 
 | --- | --- | --- |
 | `record.md` | qualquer | Ponto de partida genérico |
 | `brand/` (pasta) | `brand` | `brands/<marca>/` |
-| `principle.md` | `principle` | `experience/` |
+| `concept-flow.md` | `concept` | `concept/flows/` |
+| `principle.md` | `principle` | `guidelines/` |
 | `foundation.md` | `foundation` | `system/foundations/` |
 | `component.spec.md` | `component` | `system/components/<Componente>/` |
-| `pattern.md` | `pattern` / `template` | `system/patterns/`, `system/templates/` |
+| `pattern.md` | `pattern` / `template` | `system/patterns/`, `system/templates/`, `system/mural/` |
 | `journey.md` | `journey` | `product/journeys/` |
 | `persona.md` | `persona` | `product/personas/` |
 | `decision.md` | `decision` | `decisions/` |

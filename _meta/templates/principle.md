@@ -1,6 +1,6 @@
 ---
 kind: principle
-id: experience:XP<n>
+id: guidelines:XP<n>
 authority: draft
 owners: [<pessoa-ou-time>]
 approved_by: null

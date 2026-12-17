@@ -22,7 +22,8 @@ Cada marca tem a sua pasta. Uma base pode ter uma marca só ou várias (multi-ma
 ## O que não entra
 
 - Tokens semânticos (`color.action.primary`) e de componente: vão em `system/tokens/`.
-- Princípios de experiência digital: vão em `experience/`.
+- Visão e look & feel da experiência digital: vão em `concept/`.
+- Princípios de experiência digital: vão em `guidelines/`.
 - Pesquisa de marca, benchmarks e alternativas: vão em `decisions/`.
 
 ## Como criar uma marca

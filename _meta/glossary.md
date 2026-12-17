@@ -18,7 +18,13 @@ Um nome único para cada conceito. Agentes e pessoas usam estes termos, e não s
 
 | Termo | Definição |
 | --- | --- |
-| Design Context | A base inteira de decisões de design, com as camadas Marca, Experiência, Design System e Produto |
+| Design Context | A base inteira de decisões de design, com as camadas Marca, Concept, Guidelines, Design System e Produto |
+| Concept | Visão da experiência, anterior ao Design System. Orienta a construção dele e não é fonte para produto |
+| Guideline | Regra que não muda quando mudam a marca ou o produto |
+| Mural | Referência oficial de composição, feita só com artefatos do Design System |
+| Passagem (handoff) | Registro do que o Design System adotou, adaptou ou descartou do concept |
+| Fluxo-chave | Fluxo explorado no concept e refeito no mural. Mostra composição, não regra de negócio |
+| Tema | Aparência de uma marca aplicada ao Design System via tokens |
 | Registro | Arquivo Markdown com front matter que descreve uma decisão vigente |
 | Autoridade | Status de um registro: `draft` (não governa), `current` (governa), `archived` (substituído) |
 | Token | Valor normativo no formato DTCG |

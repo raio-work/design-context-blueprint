@@ -15,7 +15,7 @@ verified_by: []              # opcional
 # DEC-<NNN>. <Título da decisão>
 
 - **Data:** <AAAA-MM-DD>
-- **Camadas afetadas:** <marca, experiência, ds, produto>
+- **Camadas afetadas:** <marca, concept, guidelines, ds, produto>
 
 ## Contexto
 

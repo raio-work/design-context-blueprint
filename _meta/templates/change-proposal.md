@@ -20,7 +20,8 @@ Agnóstico de plataforma: use como descrição de PR, MR ou do que a plataforma 
 ## Camadas afetadas
 
 - [ ] Marca (`brands/`)
-- [ ] Experiência (`experience/`)
+- [ ] Concept (`concept/`)
+- [ ] Guidelines (`guidelines/`)
 - [ ] Design System (`system/`)
 - [ ] Produto (`product/`)
 - [ ] Governança (`decisions/`, `ops/`, `_meta/`, `AGENTS.md`)

@@ -1,4 +1,4 @@
-# experience/states/
+# guidelines/states/
 
 ## Por que existe
 

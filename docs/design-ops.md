@@ -6,11 +6,11 @@ Dec 16, 2026 · @Alexander Arrebola
 
 ## Versão e escopo
 
-**v0.1.1 · rascunho inicial (embrião).** Este é o documento oficial de Design Ops do projeto, par do [Agent-Ready Design Context v0.1.0](design-context.md). O Design Context diz **o que** está decidido e onde mora; este doc diz **como** o time estuda, explora, propõe e aprova mudanças, e como o produto é construído a partir dessas decisões.
+**v0.1.2 · rascunho inicial (embrião).** Este é o documento oficial de Design Ops do projeto, par do [Agent-Ready Design Context v0.2.0](design-context.md). O Design Context diz **o que** está decidido e onde mora; este doc diz **como** o time estuda, explora, propõe e aprova mudanças, e como o produto é construído a partir dessas decisões.
 
 O doc se divide em duas trilhas, cada uma com suas boas práticas:
 
-- **Trilha 1. Quem cuida do Design Context:** donos de Marca, Experiência e Design System, que evoluem as decisões.
+- **Trilha 1. Quem cuida do Design Context:** donos de Marca, Concept, Guidelines e Design System, que evoluem as decisões.
 - **Trilha 2. Quem consome o Design Context:** designers e times que constroem e iteram jornadas de produto no dia a dia.
 
 Versionamento: [SemVer](https://semver.org/lang/pt-BR/) aplicado ao texto. Enquanto a versão for 0.x, regras podem mudar sem aviso de compatibilidade. Mudança de regra sobe o MINOR (0.2.0); correção de redação sobe o PATCH (0.1.1). A 1.0.0 marca o primeiro uso em um produto real.
@@ -36,7 +36,7 @@ O handoff deixa de existir como etapa: quem constrói e o agente que ajuda leem 
 Sete regras valem para as duas trilhas. Tudo o que vem depois detalha uma delas.
 
 1. **Decisão é contexto aprovado no GitHub, não artefato visual.** Rascunho visual, protótipo ou tela gerada servem para ilustrar e testar. Só um registro `current` no Design Context, aprovado por PR, governa.
-2. **O dono do assunto decide.** Cada camada (Marca, Experiência, Design System) tem donos de design (design owners) declarados no CODEOWNERS do repositório. Aprovação nunca é inferida de merge, de silêncio ou de uso.
+2. **O dono do assunto decide.** Cada camada (Marca, Concept, Guidelines, Design System) tem donos de design (design owners) declarados no CODEOWNERS do repositório. Aprovação nunca é inferida de merge, de silêncio ou de uso.
 3. **Testar com o que existe antes de criar.** Toda exploração de produto usa componentes e tokens reais. Padrão novo só nasce depois de provado que os existentes não resolvem.
 4. **Todo ambiente está conectado ao Design Context.** Canvas, ferramenta de geração ou IDE recebem o mesmo contexto: MCP, AGENTS.md, Skills ou DESIGN.md gerado. Ninguém explora com uma cópia desatualizada.
 5. **O agente sabe onde parar.** O AGENTS.md diz o que segue sem revisão e o que exige uma proposta na trilha 1 antes de continuar.
@@ -45,7 +45,7 @@ Sete regras valem para as duas trilhas. Tudo o que vem depois detalha uma delas.
 
 ## Trilha 1. Estudo e evolução do Design Context
 
-Qualquer mudança de Marca, Experiência ou Design System vira uma proposta escrita, submetida por PR e revisada pelo dono do assunto. Um rascunho visual ou protótipo fora do código ilustra a proposta, mas não é a decisão.
+Qualquer mudança de Marca, Concept, Guidelines ou Design System vira uma proposta escrita, submetida por PR e revisada pelo dono do assunto. Um rascunho visual ou protótipo fora do código ilustra a proposta, mas não é a decisão.
 
 **Gatilhos** que abrem um estudo nesta trilha:
 
@@ -67,8 +67,9 @@ Qualquer mudança de Marca, Experiência ou Design System vira uma proposta escr
 | Camada | Exemplos de mudança | Revisor obrigatório |
 | --- | --- | --- |
 | Marca | Paleta de marca, voz, logo, tokens primitivos | Dono da marca |
-| Experiência | Princípios, look & feel, UX writing, estados | Dono de experiência (design) |
-| Design System | Token semântico, componente, padrão, template | Dono do DS (design) + engenharia quando há código |
+| Concept | Visão, look & feel, fluxos-chave | Dono do concept (design) |
+| Guidelines | Princípios, acessibilidade, usabilidade, UX writing, estados | Dono de guidelines (design) |
+| Design System | Token semântico, componente, padrão, template, mural | Dono do DS (design) + engenharia quando há código |
 | Entre camadas | Mudança que afeta duas camadas ou mais | Donos de todas as camadas afetadas |
 
 ## Trilha 2. Estudo e evolução de jornadas de produto
@@ -128,7 +129,7 @@ O GitHub guarda a verdade de design: o repositório do Design Context para as de
 
 | Papel | Conta no GitHub | Onde trabalha | Como entrega | Quem revisa |
 | --- | --- | --- | --- | --- |
-| Dono de decisão (Marca, Experiência, DS) | Sim, pessoal, com chave SSH e token próprios | Repositório do Design Context | Branch + PR da proposta; também revisa PRs da sua camada | Outro dono da mesma camada ou das camadas afetadas |
+| Dono de decisão (Marca, Concept, Guidelines, DS) | Sim, pessoal, com chave SSH e token próprios | Repositório do Design Context | Branch + PR da proposta; também revisa PRs da sua camada | Outro dono da mesma camada ou das camadas afetadas |
 | Designer em design to code | Não precisa | Ferramenta visual conectada ao Design Context | Artefato visual; um processo agêntico gera o código e abre o PR, com link para o artefato e crédito ao designer | Responsável pelo código do produto |
 | Designer em design in code | Sim, pessoal | Repositório do produto, via IDE + LLM ou ferramenta com canvas | Branch em seu nome; PR quando pronto | Responsável pelo código do produto |
 | Responsável pelo código do produto | Sim | Repositório do produto | Revisa, aprova ou pede mudanças | (não se aplica) |
@@ -221,7 +222,7 @@ Quando separar: se um mesmo time de Ops passar a atender vários Design Contexts
 
 ## Referências
 
-- Projeto: [Agent-Ready Design Context v0.1.0](design-context.md) · [Explorar decisões de design sem protótipo](https://claude.ai/artifact/11uZTg8g7zDQqbMzEwuLoz) (pesquisa que embasa este doc)
+- Projeto: [Agent-Ready Design Context v0.2.0](design-context.md) · [Explorar decisões de design sem protótipo](https://claude.ai/artifact/11uZTg8g7zDQqbMzEwuLoz) (pesquisa que embasa este doc)
 - Referências agênticas: [Astryx, AGENTS.md](https://github.com/meta/astryx/blob/main/AGENTS.md) · [Astryx, rubrica de escrita](https://github.com/meta/astryx/blob/main/docs/contributing/spec-writing.md) · [AGENTS.md / Agentic AI Foundation](https://openai.com/index/agentic-ai-foundation/) · [Stitch e DESIGN.md](https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-design-md/) · [Atlassian, DESIGN.md](https://www.atlassian.com/blog/how-we-build/atlassians-design-md-is-here-what-we-learned-testing-portable-design-context-in-practice) · [Figma, agentes no canvas](https://www.figma.com/blog/the-figma-canvas-is-now-open-to-agents/)
 - Processo e Design Ops: [Brad Frost, Agentic design systems in 2026](https://bradfrost.com/blog/post/agentic-design-systems-in-2026/) · [Valtech, Figma, GitHub and the changing toolkit](https://valtechdesign.substack.com/p/figma-github-and-the-changing-toolkit) · [Design Buddies, The new design process](https://designbuddies.substack.com/p/the-new-design-process-2026-edition) · [From operating to orchestrating (Fin)](https://verifiedinsider.substack.com/p/from-operating-to-orchestrating-the) · [Thoughtworks, Design system decision records](https://www.thoughtworks.com/en-us/radar/techniques/design-system-decision-records) · [NN/g, Vague prototyping](https://www.nngroup.com/articles/vague-prototyping/) · [HAIEXPLORE, arXiv](https://arxiv.org/html/2512.18388v1) · [Smashing, AI-ready documentation](https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/)
 - GitHub: [CODEOWNERS](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) · [Chaves SSH](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) · [Tokens de acesso](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) · [SemVer pt-BR](https://semver.org/lang/pt-BR/)

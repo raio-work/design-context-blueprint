@@ -7,7 +7,7 @@
   "additionalProperties": false,
   "properties": {
     "kind": {
-      "enum": ["brand", "principle", "foundation", "component", "pattern", "template", "decision", "process", "product", "persona", "journey", "flow", "glossary"]
+      "enum": ["brand", "concept", "principle", "foundation", "component", "pattern", "template", "decision", "process", "product", "persona", "journey", "flow", "glossary"]
     },
     "id": { "type": "string", "pattern": "^([a-z]+:[A-Za-z0-9_./<>-]+|DEC-[0-9]{3}|OPS-[0-9]{3})$" },
     "authority": { "enum": ["draft", "current", "archived"] },

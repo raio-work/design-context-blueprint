@@ -30,4 +30,4 @@ verified_by: []              # opcional
 
 ## Princípios mais relevantes
 
-<!-- ids de experience: -->
+<!-- ids de guidelines: -->

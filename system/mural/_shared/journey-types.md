@@ -1,6 +1,6 @@
 ---
-kind: principle
-id: experience:states/user
+kind: pattern
+id: system:mural/_shared/journey-types
 authority: draft
 owners: []
 approved_by: null
@@ -10,22 +10,22 @@ references: []
 superseded_by: null
 ---
 
-# Estados do usuário
+# Tipos de jornada
 
-> Esqueleto v0.1.0. A preencher a partir da marca de referência.
+> Esqueleto v0.2.0. A preencher com artefatos do Design System.
 
-## Foco
-
-<!-- a preencher -->
-
-## Hover e pressionado
+## Full page
 
 <!-- a preencher -->
 
-## Seleção
+## Drawer
 
 <!-- a preencher -->
 
-## Entrada inválida
+## Jornada em etapas
+
+<!-- a preencher -->
+
+## Como escolher
 
 <!-- a preencher -->

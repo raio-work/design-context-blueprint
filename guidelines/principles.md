@@ -1,6 +1,6 @@
 ---
 kind: principle
-id: experience:principles
+id: guidelines:principles
 authority: draft
 owners: []
 approved_by: null

@@ -1,6 +1,6 @@
 ---
 kind: principle
-id: experience:accessibility
+id: guidelines:states/system
 authority: draft
 owners: []
 approved_by: null
@@ -10,26 +10,26 @@ references: []
 superseded_by: null
 ---
 
-# Acessibilidade como intenção
+# Estados do sistema
 
 > Esqueleto v0.1.0. A preencher a partir da marca de referência.
 
-## Nível de conformidade
+## Carregando
 
 <!-- a preencher -->
 
-## O que precisa ser percebido
+## Vazio
 
 <!-- a preencher -->
 
-## Teclado e foco
+## Erro
 
 <!-- a preencher -->
 
-## Leitores de tela
+## Sucesso
 
 <!-- a preencher -->
 
-## Movimento reduzido
+## Offline
 
 <!-- a preencher -->

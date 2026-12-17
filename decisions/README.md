@@ -20,4 +20,4 @@ Registros do Design Context descrevem **o que vale hoje**, sem histórico nem pe
 
 | Id | Título | Status | Camadas |
 | --- | --- | --- | --- |
-| | _nenhuma decisão registrada ainda_ | | |
+| [DEC-001](DEC-001-concept-guidelines-mural.md) | Separar Experiência em Concept e Guidelines, e criar o Mural | draft | Concept, Guidelines, DS |

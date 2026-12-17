@@ -12,7 +12,7 @@ superseded_by: null
 
 # Trilha 1. Estudo e evolução do Design Context
 
-Qualquer mudança de Marca, Experiência ou Design System vira uma proposta de mudança escrita (PR/MR, conforme a plataforma), revisada pelo dono do assunto.
+Qualquer mudança de Marca, Concept, Guidelines ou Design System vira uma proposta de mudança escrita (PR/MR, conforme a plataforma), revisada pelo dono do assunto.
 
 ## Gatilhos
 
@@ -34,8 +34,9 @@ Qualquer mudança de Marca, Experiência ou Design System vira uma proposta de m
 | Camada | Exemplos | Revisor obrigatório |
 | --- | --- | --- |
 | Marca | Paleta, voz, logo, primitivos | Dono da marca |
-| Experiência | Princípios, look & feel, UX writing, estados | Dono de experiência |
-| Design System | Token semântico, componente, padrão, template | Dono do DS + engenharia quando há código |
+| Concept | Visão, look & feel, fluxos-chave | Dono do concept |
+| Guidelines | Princípios, acessibilidade, usabilidade, UX writing, estados | Dono de guidelines |
+| Design System | Token semântico, componente, padrão, template, mural | Dono do DS + engenharia quando há código |
 | Entre camadas | Afeta duas camadas ou mais | Donos de todas as camadas afetadas |
 
 > v0: sem donos definidos e sem CI, as etapas 3 a 5 são feitas manualmente.

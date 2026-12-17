@@ -2,6 +2,32 @@
 
 Registra mudanças em registros `current` e na estrutura da base. Formato inspirado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/), versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.2.0] - 2026-12-17
+
+A camada Experiência misturava uma visão que orienta com regras que obrigam. Ela se divide em Concept e Guidelines, e o Design System ganha o Mural. Racional completo em [`decisions/DEC-001-concept-guidelines-mural.md`](decisions/DEC-001-concept-guidelines-mural.md).
+
+### Adicionado
+
+- `concept/`: visão da experiência, anterior ao Design System. Traz `vision.md`, `look-and-feel.md`, `references/`, `flows/` (5 a 10 fluxos-chave) e `handoff.md` (o que o DS adotou, adaptou ou descartou).
+- `guidelines/`: regras que valem para qualquer marca e produto. Novo registro `usability.md`.
+- `system/mural/`: referência oficial de composição, feita só com artefatos do DS. `_shared/` guarda navegação, intervenção, tipos de jornada, feedbacks e os fluxos-chave; uma pasta por tema guarda só o que muda na composição.
+- Regra no `AGENTS.md`: o concept orienta a construção do DS e nunca é fonte para tela de produto, mesmo quando `current`.
+- Tipo de registro `concept` no schema e template `concept-flow.md`.
+- `DEC-001`, primeira decisão registrada.
+
+### Alterado
+
+- A base passa de quatro para cinco camadas: Marca → Concept → Guidelines → Design System → Produto.
+- `principles.md`, `accessibility.md`, `content.md` e `states/` vão de `experience/` para `guidelines/`. `look-and-feel.md` vai para `concept/`.
+- `content.md` fica restrito ao que é universal. Tom de voz continua em `brands/<marca>/voice.md`.
+- Ids `experience:*` passam a `concept:*` ou `guidelines:*`.
+- Donos: o papel `experiencia` se divide em `concept` e `guidelines`.
+- `docs/design-context.md` sobe para 0.2.0 e `docs/design-ops.md` para 0.1.2, alinhados às cinco camadas.
+
+### Removido
+
+- `experience/`, substituída por `concept/` e `guidelines/`.
+
 ## [0.1.2] - 2026-12-16
 
 ### Adicionado

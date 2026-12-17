@@ -5,6 +5,10 @@ Agnóstico de plataforma.
 
 # Exploração: <título>
 
+## Design brief
+
+<!-- Opcional. Link do design brief, que diz por que e o que testar. Este arquivo diz como explorar. -->
+
 ## Pergunta
 
 <!-- Qual jornada, qual hipótese. -->

@@ -24,7 +24,7 @@ superseded_by: null
 
 ## Para quem consome o Design Context
 
-- Começar pela pergunta e por duas ou três direções.
+- Começar pela pergunta e por duas ou três direções. Sem pergunta clara, ver [`discovery.md`](discovery.md).
 - Escolher a fidelidade pela pergunta: direção pede rascunho, comportamento pede código.
 - Compor antes de criar.
 - Registrar a lacuna em vez de contornar.

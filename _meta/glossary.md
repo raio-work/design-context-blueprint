@@ -31,6 +31,10 @@ Um nome único para cada conceito. Agentes e pessoas usam estes termos, e não s
 | Token primitivo | Valor cru da marca, sem papel de uso |
 | Token semântico | Valor com papel de uso (`color.action.primary`) |
 | Saída gerada | Arquivo produzido a partir dos registros e nunca editado à mão (`llms.txt`, `DESIGN.md`) |
+| Desafio | Descrição de quem tem a dificuldade, em que situação e com que efeito. Não é o pedido nem a solução |
+| Hipótese | Suposição escrita de um jeito que pode se provar errada, com métrica |
+| Atrito | O que dificulta a tarefa da pessoa em uma interface |
+| Design brief | O que se sabe sobre um desafio, em hipóteses com métricas. Não é plano de projeto |
 | Portão | As três faixas do AGENTS.md: segue, segue e registra, para e propõe |
 | Relatório de lacuna | Aviso de que o contexto não cobre um caso (gap report) |
 | Trilha 1 | Fluxo de quem cuida do Design Context |

@@ -6,7 +6,7 @@ owners: []
 approved_by: null
 approved_at: null
 applies_to: [all]
-references: [ops:principles, ops:gate]
+references: [ops:principles, ops:gate, ops:discovery]
 superseded_by: null
 ---
 
@@ -26,7 +26,7 @@ Toda exploração de jornada usa componentes e tokens reais, conectada ao Design
 
 ## Fluxo
 
-1. **Começar pela pergunta** (template `_meta/templates/exploration-brief.md`). Duas ou três direções.
+1. **Começar pela pergunta** (template `_meta/templates/exploration-brief.md`). Duas ou três direções. Se a pergunta ainda não está clara, [`../discovery.md`](../discovery.md) ajuda a chegar nela.
 2. **Explorar com o que existe.**
 3. **Passar pelo portão** (`gate.md`).
 4. **Testar cedo** com usuário.

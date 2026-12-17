@@ -2,7 +2,7 @@
 
 Instrução canônica para qualquer agente (Claude Code, Cursor, Copilot, Stitch, servidores MCP) que leia ou altere este repositório, ou que construa produto a partir dele. Outros arquivos de instrução (como `CLAUDE.md`) apenas apontam para cá.
 
-> **v0.2.0 · estrutura.** A base ainda não tem registros `current`. Enquanto isso for verdade, não há decisão de design vigente: não invente valores, componentes ou regras de marca a partir deste repositório.
+> **v0.3.0 · estrutura.** A base ainda não tem registros `current`. Enquanto isso for verdade, não há decisão de design vigente: não invente valores, componentes ou regras de marca a partir deste repositório.
 
 ## O que é este repositório
 
@@ -38,6 +38,11 @@ Transversais: `docs/` (orientação, não governa), `decisions/` (decisões entr
 | **Segue e registra** | Variante permitida mas incomum; ajuste local de layout dentro do grid; caso não coberto que não contraria nenhuma regra | Construa e abra um relatório de lacuna (template em `_meta/templates/gap-report.md`) |
 | **Para e propõe** | Componente ou padrão novo; token novo ou valor cru (cor, espaço, raio fora dos tokens); mudança de comportamento ou acessibilidade de componente; contrariar regra MUST/MUST NOT; mudança de marca ou voz | Interrompa e avise a pessoa. Ela abre uma proposta (trilha 1 em `ops/tracks/context.md`) ou volta a usar o que existe |
 
+## Antes de gerar interface
+
+- SHOULD, quando faltar clareza sobre o problema, sugerir as skills `analisar-desafio`, `analisar-interface` ou `montar-briefing-design` e seguir com o pedido, declarando as suposições. Discovery é orientação (`ops/framing.md` e `ops/discovery.md`), nunca bloqueio. Por não serem decisão de design, as duas podem ser consultadas mesmo em `draft`.
+- MUST NOT apresentar suposição como fato nem inventar evidência sobre pessoas, dados ou métricas.
+
 ## Como escrever ou alterar registros
 
 - MUST partir do template do tipo em `_meta/templates/` e preencher o front matter definido em `_meta/schemas/record.schema.json`.
@@ -51,7 +56,7 @@ Transversais: `docs/` (orientação, não governa), `decisions/` (decisões entr
 ## Convenções
 
 - Ids: `<camada>:<caminho>` (ex.: `guidelines:XP3`, `system:components/Button`, `brand:<marca>/voice`). Decisões: `DEC-NNN`. Decisões de Ops: `OPS-NNN`.
-- Arquivos e pastas em inglês, kebab-case; componentes em PascalCase. Conteúdo em pt-BR.
+- Arquivos e pastas em inglês, kebab-case; componentes em PascalCase. Exceção: nomes de skills em português, verbo + objeto (ex.: `analisar-desafio`). Conteúdo em pt-BR.
 - Tokens: DTCG 2025.10, extensão `.tokens.json`.
 - Branches (a partir da v1): `<usuario>/<assunto>-<descricao-curta>`.
 

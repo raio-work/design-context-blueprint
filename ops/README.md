@@ -6,18 +6,22 @@ O Design Context diz **o que** está decidido. Esta pasta é a parte da governan
 
 Ela fica dentro do Design Context, e não num repositório à parte, porque o processo está acoplado ao contexto: o portão do AGENTS.md, os donos (`_meta/governance/owners.yaml`) e os templates de proposta vivem aqui, e uma mudança de regra entra na mesma proposta que a sua aplicação.
 
-Documento de origem: [Design Ops para Design Agêntico v0.1.2](../docs/design-ops.md). Os arquivos abaixo são a versão em registros desse documento, todos em `draft` até os donos serem definidos.
+Documento de origem: [Design Ops para Design Agêntico v0.1.3](../docs/design-ops.md). Os arquivos abaixo são a versão em registros desse documento, todos em `draft` até os donos serem definidos.
 
 ## Duas trilhas
 
 - **Trilha 1. Quem cuida do Design Context:** donos de Marca, Concept, Guidelines e DS, que evoluem as decisões ([`tracks/context.md`](tracks/context.md)).
 - **Trilha 2. Quem consome o Design Context:** designers e times que constroem e iteram jornadas de produto ([`tracks/product.md`](tracks/product.md)).
 
+Antes das duas, quando o problema ainda não está claro, [`framing.md`](framing.md) e [`discovery.md`](discovery.md) orientam a investigação. Não são etapa obrigatória.
+
 ## Arquivos
 
 | Arquivo | Conteúdo |
 | --- | --- |
 | `principles.md` | Sete princípios de operação |
+| `framing.md` | Como trazer o desafio e avaliar o que já se tem (orientação) |
+| `discovery.md` | Por onde começar e qual investigação ajuda em qual lacuna (orientação) |
 | `tracks/context.md` | Trilha 1: estudo e evolução do Design Context |
 | `tracks/product.md` | Trilha 2: estudo e evolução de jornadas de produto |
 | `gate.md` | Portão do AGENTS.md (fonte do trecho gerado) |

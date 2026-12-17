@@ -6,7 +6,7 @@ Dec 16, 2026 · @Alexander Arrebola
 
 ## Versão e escopo
 
-**v0.1.2 · rascunho inicial (embrião).** Este é o documento oficial de Design Ops do projeto, par do [Agent-Ready Design Context v0.2.0](design-context.md). O Design Context diz **o que** está decidido e onde mora; este doc diz **como** o time estuda, explora, propõe e aprova mudanças, e como o produto é construído a partir dessas decisões.
+**v0.1.3 · rascunho inicial (embrião).** Este é o documento oficial de Design Ops do projeto, par do [Agent-Ready Design Context v0.2.0](design-context.md). O Design Context diz **o que** está decidido e onde mora; este doc diz **como** o time estuda, explora, propõe e aprova mudanças, e como o produto é construído a partir dessas decisões.
 
 O doc se divide em duas trilhas, cada uma com suas boas práticas:
 
@@ -42,6 +42,16 @@ Sete regras valem para as duas trilhas. Tudo o que vem depois detalha uma delas.
 5. **O agente sabe onde parar.** O AGENTS.md diz o que segue sem revisão e o que exige uma proposta na trilha 1 antes de continuar.
 6. **Tudo é rastreável.** Mudança de contexto ou de produto entra por branch e PR, com link para a exploração e a evidência que a motivou. A exploração é arquivada, nunca apagada, para que esse link continue valendo.
 7. **Processo na medida.** Cada ritual existe para destravar uma decisão. Se não destrava, sai.
+
+## Antes das trilhas: discovery
+
+Quando o problema ainda não está claro, vale investigar antes de propor uma mudança ou gerar interface. A base traz orientações e skills para isso, e não uma etapa obrigatória: quem já tem uma hipótese segue direto para a trilha.
+
+- **Trazer o desafio** ([`ops/framing.md`](../ops/framing.md)): separar pedido, sintoma e causa, e avaliar o que já se sabe.
+- **Investigar** ([`ops/discovery.md`](../ops/discovery.md)): escolher a investigação pela lacuna e transformar suposições em hipóteses com métricas.
+- **Skills de apoio:** `analisar-desafio`, `analisar-interface` e `montar-briefing-design`.
+
+A base guarda só o método. Pesquisa, dados e briefs preenchidos ficam com o time de produto, e as perguntas de cada contexto são definidas com o cliente.
 
 ## Trilha 1. Estudo e evolução do Design Context
 

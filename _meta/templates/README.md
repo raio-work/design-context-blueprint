@@ -28,7 +28,8 @@ Para que todo registro de um mesmo tipo tenha a mesma forma. Isso ajuda pessoas 
 | --- | --- |
 | `change-proposal.md` | Proposta de mudança no Design Context (descrição de PR/MR) |
 | `gap-report.md` | Relatório de lacuna |
-| `exploration-brief.md` | Brief de exploração de jornada |
+| `design-brief.md` | Design brief: o que se sabe, hipóteses e métricas (por que e o que testar) |
+| `exploration-brief.md` | Brief de exploração de jornada (como explorar) |
 
 Para usar os templates de processo como templates nativos de uma plataforma Git, veja [`../adapters/`](../adapters/). Tokens seguem DTCG e têm exemplo em `brand/tokens/`.
 

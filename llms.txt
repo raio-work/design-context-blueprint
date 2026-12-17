@@ -18,4 +18,6 @@
 ## Governança
 - [Decisões](decisions/README.md)
 - [Design Ops](ops/README.md)
+- [Discovery](ops/discovery.md)
+- [Skills](skills/README.md)
 - [Glossário](_meta/glossary.md)

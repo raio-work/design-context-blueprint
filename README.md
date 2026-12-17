@@ -2,7 +2,7 @@
 
 Blueprint de um **Design Context** (Contexto de Design): a base versionada que guarda todas as decisões e assets de design de uma marca (ou multi-marcas) e do seu ecossistema de produtos, escritas como registros de texto que pessoas e agentes conseguem ler e seguir.
 
-> **v0.2.0 · só estrutura.** Ainda não há conteúdo de marca. A base será preenchida a partir de uma marca real com Design System existente e servirá de referência para todos os próximos projetos.
+> **v0.3.0 · só estrutura.** Ainda não há conteúdo de marca. A base será preenchida a partir de uma marca real com Design System existente e servirá de referência para todos os próximos projetos.
 
 Documentos de orientação em [`docs/`](docs/): [Agent-Ready Design Context](docs/design-context.md) (o que é a base e como se organiza) e [Design Ops para Design Agêntico](docs/design-ops.md) (como ela evolui). Este repositório é a implementação deles, e os dois evoluem aqui.
 
@@ -52,8 +52,8 @@ Fase seguinte: ecossistema de produtos, personas, jornadas e fluxos como especif
 | Pasta | Para quê |
 | --- | --- |
 | [`decisions/`](decisions/) | Registros de decisão para mudanças entre camadas (`DEC-NNN`) |
-| [`ops/`](ops/) | Processo de Design Ops: como o time estuda, propõe e aprova mudanças nesta base |
-| [`skills/`](skills/) | Agent Skills para tarefas de design (aplicar voz, gerar tela, revisar a11y) |
+| [`ops/`](ops/) | Processo de Design Ops: como o time investiga um desafio, estuda, propõe e aprova mudanças nesta base |
+| [`skills/`](skills/) | Agent Skills para tarefas de design (analisar desafio, analisar interface, montar briefing de design) |
 | [`mcp/`](mcp/) | Servidor MCP que servirá registros e tokens |
 | [`_meta/`](_meta/) | Templates por tipo de registro, schema do front matter, donos, glossário, adaptadores de plataforma |
 | [`docs/`](docs/) | Documentos de orientação: Design Context e Design Ops. Explicam e justificam, não governam |

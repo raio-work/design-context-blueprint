@@ -8,12 +8,22 @@ Nem toda tarefa de design cabe em "leia o contexto e construa". Algumas são pro
 
 ```text
 skills/
-└── <nome-da-skill>/      # kebab-case, verbo + objeto
+└── <nome-da-skill>/      # kebab-case, verbo + objeto, em português
     ├── SKILL.md          # instruções (front matter name + description)
     └── ...               # arquivos de apoio opcionais (exemplos, scripts)
 ```
 
 Template: [`_meta/templates/SKILL.md`](../_meta/templates/SKILL.md).
+
+## Skills disponíveis
+
+| Skill | Para quê |
+| --- | --- |
+| [`analisar-desafio`](analisar-desafio/SKILL.md) | Reunir insumos, mostrar lacunas e sugerir investigações |
+| [`analisar-interface`](analisar-interface/SKILL.md) | Examinar uma interface existente e listar atritos com evidência |
+| [`montar-briefing-design`](montar-briefing-design/SKILL.md) | Compilar o que se sabe em hipóteses com métricas |
+
+As três apoiam [`ops/discovery.md`](../ops/discovery.md). Funcionam sozinhas e em qualquer ordem.
 
 ## Skills previstas
 

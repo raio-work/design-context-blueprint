@@ -20,7 +20,7 @@ superseded_by: null
 
 ## Aprendizados do Discovery
 
-<!-- a preencher -->
+<!-- a preencher; só a conclusão. A pesquisa e o design brief ficam com o time de produto. -->
 
 ## Visão da experiência
 

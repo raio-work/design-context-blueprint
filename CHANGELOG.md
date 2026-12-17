@@ -2,6 +2,24 @@
 
 Registra mudanças em registros `current` e na estrutura da base. Formato inspirado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/), versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.3.0] - 2026-12-17
+
+A base orientava a produção de Design System e interface, mas não o que vem antes: entender o desafio. Esta versão traz orientações de discovery em `ops/` e skills de apoio. Nada aqui é etapa obrigatória.
+
+### Adicionado
+
+- `ops/framing.md`: como trazer o desafio de design e avaliar o que já se tem. Traz uma seção para as perguntas definidas com cada cliente.
+- `ops/discovery.md`: por onde começar e qual investigação ajuda em qual lacuna.
+- Template `design-brief.md`: compila o que se sabe em hipóteses, cada uma com a sua métrica.
+- Skills `analisar-desafio`, `analisar-interface` e `montar-briefing-design`, as primeiras da base.
+- `AGENTS.md`: quando falta clareza sobre o problema, o agente sugere as skills de discovery e segue, sem bloquear.
+
+### Alterado
+
+- `exploration-brief.md` aponta para o design brief. O design brief diz por que e o que testar; o de exploração diz como explorar.
+- Convenção de nomes: skills em português, no formato verbo + objeto. Os demais arquivos e pastas continuam em inglês.
+- `docs/design-ops.md` sobe para 0.1.3, com a seção sobre discovery.
+
 ## [0.2.0] - 2026-12-17
 
 A camada Experiência misturava uma visão que orienta com regras que obrigam. Ela se divide em Concept e Guidelines, e o Design System ganha o Mural. Racional completo em [`decisions/DEC-001-concept-guidelines-mural.md`](decisions/DEC-001-concept-guidelines-mural.md).

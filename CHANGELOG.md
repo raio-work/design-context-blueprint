@@ -2,6 +2,13 @@
 
 Registra mudanças em registros `current` e na estrutura da base. Formato inspirado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/), versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.3.1] - 2026-12-19
+
+### Adicionado
+
+- `docs/token-mapping.md` (0.1.0): como uma decisão de design chega à lib de código. Passo a passo em Design para multimarcas, temas e modos, tradução para o Design Context e de-para para o shadcn/ui sem editar os componentes. Documento de orientação; não muda regra.
+- `docs/README.md` lista o novo documento.
+
 ## [0.3.0] - 2026-12-17
 
 A base orientava a produção de Design System e interface, mas não o que vem antes: entender o desafio. Esta versão traz orientações de discovery em `ops/` e skills de apoio. Nada aqui é etapa obrigatória.
